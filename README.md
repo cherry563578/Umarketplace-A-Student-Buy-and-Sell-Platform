@@ -21,16 +21,16 @@
 ‣ Automatic sorting of item listings by status (reserved then available and sold)
 
 # DSA (model > ItemsFileStore)
-1. Dynamic Array (ArrayList<Items>)
-2. HashMap (Map<String, Items> and Map<String, List<Items>>)
-3. Set (HashSet<String>)
+1. Dynamic Array `ArrayList<Items>`
+2. HashMap `Map<String, Items> and Map<String, List<Items>>`
+3. Set `HashSet<String>`
 
 # Algorithms 
-1. Linear Search (controller > HomePageController > applyfilters())
+1. Linear Search `controller` → `HomePageController` → `applyfilters()`
    ‣ O(N)
-2. Filtering Algorithm (HomePageController > applyfilters())
+2. Filtering Algorithm `HomePageController` → `applyfilters()`
    ‣ O(n)
-3. Merge Sort (util > Algorithms > mergeSort())
+3. Merge Sort `util` → `Algorithms → mergeSort()`
    ‣ O(N log N)
 
 # Team Members and Roles
