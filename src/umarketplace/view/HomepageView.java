@@ -8,7 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 import javax.swing.*;
 import javax.swing.plaf.basic.BasicButtonUI;
-import umarketplace.model.Listing;
+import umarketplace.model.Items;
 
 public class HomepageView extends JFrame {
 
@@ -30,9 +30,10 @@ public class HomepageView extends JFrame {
     public JButton schoolSuppliesButton;
     public JButton electronicsButton;
     public JButton othersButton;
+    private JPanel categoryIndicator;
 
     // 5 Reusable Listing Card Panels (204 x 311 px)
-    public final List<ListingCardPanel> listingCards = new ArrayList<>();
+    public final List<HomePageItemsPanel> listingCards = new ArrayList<>();
 
     // Pagination Controls (<<, 1..5, >>)
     public JButton prevPageButton;
@@ -63,7 +64,7 @@ public class HomepageView extends JFrame {
                 return loaded;
             }
         } catch (Exception ex) {
-           
+
         }
         return null;
     }
@@ -80,7 +81,7 @@ public class HomepageView extends JFrame {
     }
 
     public HomepageView() {
-        this.customBaseFont = loadCustomFont("HelveticaNowDisplay-Regular.ttf");
+        this.customBaseFont = loadCustomFont("fonts/HelveticaNowDisplay-Regular.ttf");
 
         setTitle("UMarketplace - Homepage");
         setSize(1280, 720);
@@ -88,7 +89,7 @@ public class HomepageView extends JFrame {
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
 
-        BackgroundPanel bgPanel = new BackgroundPanel("UMarketplaceHome.jpg");
+        BackgroundPanel bgPanel = new BackgroundPanel("backgrounds/UMarketplaceHome.jpg");
         bgPanel.setLayout(null);
         setContentPane(bgPanel);
 
@@ -112,7 +113,7 @@ public class HomepageView extends JFrame {
         // --- SEARCH FIELD & SEARCH BUTTON ---
         searchField = new JTextField();
         Font searchFont = (customBaseFont != null)
-            ? customBaseFont.deriveFont(Font.PLAIN, 14f)
+            ? customBaseFont.deriveFont(Font.PLAIN, 16f)
             : resolveUiFont(Font.PLAIN, 14);
         searchField.setFont(searchFont);
         searchField.setOpaque(false);
@@ -152,6 +153,11 @@ public class HomepageView extends JFrame {
         bgPanel.add(electronicsButton);
         bgPanel.add(othersButton);
 
+        categoryIndicator = new JPanel();
+        categoryIndicator.setBackground(Color.decode("#af2532"));
+        categoryIndicator.setVisible(false);
+        bgPanel.add(categoryIndicator);
+
         // --- 5 REUSABLE LISTING CARD PANELS ACROSS THE ROW ---
         int startX = 40;
         int cardY = 268;
@@ -160,7 +166,7 @@ public class HomepageView extends JFrame {
         int gapX = 41;
 
         for (int i = 0; i < ITEMS_PER_PAGE; i++) {
-            ListingCardPanel card = new ListingCardPanel(cardW, cardH);
+            HomePageItemsPanel card = new HomePageItemsPanel(cardW, cardH);
             card.setLocation(startX + i * (cardW + gapX), cardY);
             bgPanel.add(card);
             listingCards.add(card);
@@ -168,7 +174,7 @@ public class HomepageView extends JFrame {
 
         // --- PAGINATION OVERLAYS (<<, 1..5, >>) ---
         prevPageButton = createTransparentButton();
-        prevPageButton.setBounds(410, 636, 42, 34);
+        prevPageButton.setBounds(398, 606, 42, 34);
         bgPanel.add(prevPageButton);
 
         int pageStartX = 442;
@@ -178,17 +184,57 @@ public class HomepageView extends JFrame {
             pBtn.setText(String.valueOf(p + 1));
             pBtn.setFont(resolveUiFont(Font.PLAIN, 16));
             pBtn.setForeground(new Color(120, 120, 120));
-            pBtn.setBounds(pageStartX + p * pageW, 615, pageW, 34); 
+            pBtn.setBounds(pageStartX + p * pageW, 615, pageW, 34);
             pageButtons.add(pBtn);
             bgPanel.add(pBtn);
         }
-        
+
         nextPageButton = createTransparentButton();
-        nextPageButton.setBounds(762, 636, 42, 34);
+        nextPageButton.setBounds(810, 606, 42, 34);
         bgPanel.add(nextPageButton);
     }
 
-    public void showListingDetailsPopup(Component anchor, Listing item) {
+    public void setActiveCategory(String category) {
+        JButton activeBtn = null;
+        if (category != null) {
+            switch (category) {
+                case "Books":
+                    activeBtn = booksButton;
+                    break;
+                case "Uniforms":
+                    activeBtn = uniformsButton;
+                    break;
+                case "School Supplies":
+                    activeBtn = schoolSuppliesButton;
+                    break;
+                case "Electronics":
+                    activeBtn = electronicsButton;
+                    break;
+                case "Others":
+                    activeBtn = othersButton;
+                    break;
+                default:
+                    activeBtn = null;
+                    break;
+            }
+        }
+
+        if (activeBtn == null) {
+            categoryIndicator.setVisible(false);
+        } else {
+            int lineHeight = 3;
+            int x = activeBtn.getX();
+            int y = activeBtn.getY() + activeBtn.getHeight() + 1;
+            int w = activeBtn.getWidth();
+            categoryIndicator.setBounds(x, y, w, lineHeight);
+            categoryIndicator.setVisible(true);
+        }
+
+        getContentPane().revalidate();
+        getContentPane().repaint();
+    }
+
+    public void showListingDetailsPopup(Component anchor, Items item) {
         if (item == null) return;
 
         JPopupMenu detailsPopup = new JPopupMenu();
@@ -221,11 +267,11 @@ public class HomepageView extends JFrame {
         return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;");
     }
 
-    public void renderListings(List<Listing> pageItems, int currentPage, int totalPages) {
+    public void renderListings(List<Items> pageItems, int currentPage, int totalPages) {
         for (int i = 0; i < ITEMS_PER_PAGE; i++) {
-            ListingCardPanel card = listingCards.get(i);
+            HomePageItemsPanel card = listingCards.get(i);
             if (i < pageItems.size()) {
-                Listing item = pageItems.get(i);
+                Items item = pageItems.get(i);
                 ImageIcon scaledIcon = loadScaledIcon(
                     item.getImagePath(),
                     card.imageLabel.getWidth(),
@@ -241,11 +287,18 @@ public class HomepageView extends JFrame {
         prevPageButton.setEnabled(currentPage > 1);
         nextPageButton.setEnabled(currentPage < totalPages);
 
-        for (int p = 0; p < pageButtons.size(); p++) {
-            int pageNum = p + 1;
+        int visibleCount = pageButtons.size();
+        int maxStart = Math.max(1, totalPages - visibleCount + 1);
+        int windowStart = Math.max(1, Math.min(currentPage - (visibleCount / 2), maxStart));
+
+        for (int p = 0; p < visibleCount; p++) {
+            int pageNum = windowStart + p;
             JButton btn = pageButtons.get(p);
             btn.setText(String.valueOf(pageNum));
-            btn.setEnabled(pageNum <= totalPages);
+            btn.setActionCommand(String.valueOf(pageNum));
+            boolean exists = pageNum <= totalPages;
+            btn.setVisible(exists);
+            btn.setEnabled(exists);
             if (pageNum == currentPage) {
                 btn.setFont(resolveUiFont(Font.BOLD, 15));
                 btn.setForeground(new Color(166, 28, 42));
@@ -289,7 +342,7 @@ public class HomepageView extends JFrame {
         return button;
     }
 
-    public void togglePriceFilterMenu(String[] options, java.util.function.Consumer<String> onSelect) { 
+    public void togglePriceFilterMenu(String[] options, java.util.function.Consumer<String> onSelect) {
         if (pricePopupMenu != null && pricePopupMenu.isShowing()) {
             pricePopupMenu.setVisible(false);
             lastPopupHideTime = System.currentTimeMillis();
@@ -332,6 +385,30 @@ public class HomepageView extends JFrame {
         }
 
         pricePopupMenu.show(priceFilterButton, 0, priceFilterButton.getHeight());
+    }
+
+    public void showSellerContactDialog(Items item) {
+        if (item == null) return;
+
+        String fbName = safeValue(item.getSellerFacebookName());
+        String email = safeValue(item.getSellerStudentEmail());
+        String contactNum = safeValue(item.getSellerContactNumber());
+
+        String message = "(Seller Information)\n"
+            + "Seller Facebook name: " + fbName + "\n"
+            + "Seller Student email: " + email + "\n"
+            + "Seller Contact number: " + contactNum;
+
+        JOptionPane.showMessageDialog(
+            this,
+            message,
+            "Seller Contact",
+            JOptionPane.INFORMATION_MESSAGE
+        );
+    }
+
+    private String safeValue(String value) {
+        return (value == null || value.trim().isEmpty()) ? "N/A" : value.trim();
     }
 
     class BackgroundPanel extends JPanel {

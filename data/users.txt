@@ -1,0 +1,58 @@
+123456|Marco Santos|College of Computing Education|BSIT|m.santos.123456@umindanao.edu.ph|0917-111-0001|Marco Santos|password123
+123457|Bianca Reyes|College of Arts and Sciences Education|BS Psychology|b.reyes.123457@umindanao.edu.ph|0917-111-0002|Bianca Reyes|password123
+123458|Carlo Mendoza|College of Computing Education|BSCS|c.mendoza.123458@umindanao.edu.ph|0917-111-0003|Carlo Mendoza|password123
+123459|Denise Cruz|College of Engineering Education|BSCpE|d.cruz.123459@umindanao.edu.ph|0917-111-0004|Denise Cruz|password123
+123460|Ethan Villanueva|College of Accounting Education|BSA|e.villanueva.123460@umindanao.edu.ph|0917-111-0005|Ethan Villanueva|password123
+123461|Fiona Bautista|College of Teacher Education|BSED|f.bautista.123461@umindanao.edu.ph|0917-111-0006|Fiona Bautista|password123
+123463|Hannah Aquino|College of Business Administration Education|BSBA|h.aquino.123463@umindanao.edu.ph|0917-111-0008|Hannah Aquino|password123
+123464|Ivan Ramos|College of Computing Education|BSIT|i.ramos.123464@umindanao.edu.ph|0917-111-0009|Ivan Ramos|password123
+123465|Julia Fernandez|College of Arts and Sciences Education|AB Communication|j.fernandez.123465@umindanao.edu.ph|0917-111-0010|Julia Fernandez|password123
+123466|Kevin Garcia|College of Computing Education|BSIT|k.garcia.123466@umindanao.edu.ph|0917-111-0011|Kevin Garcia|password123
+123467|Lara Martinez|College of Business Administration Education|BSBA|l.martinez.123467@umindanao.edu.ph|0917-111-0012|Lara Martinez|password123
+123468|Miguel Torres|College of Engineering Education|BSCE|m.torres.123468@umindanao.edu.ph|0917-111-0013|Miguel Torres|password123
+123469|Nicole Flores|College of Accounting Education|BSA|n.flores.123469@umindanao.edu.ph|0917-111-0014|Nicole Flores|password123
+123470|Oscar Rivera|College of Computing Education|BSCS|o.rivera.123470@umindanao.edu.ph|0917-111-0015|Oscar Rivera|password123
+123471|Patricia Gonzales|College of Teacher Education|BEED|p.gonzales.123471@umindanao.edu.ph|0917-111-0016|Patricia Gonzales|password123
+123472|Quentin Herrera|College of Engineering Education|BSEE|q.herrera.123472@umindanao.edu.ph|0917-111-0017|Quentin Herrera|password123
+123473|Rachel Mendoza|College of Computing Education|BSIT|r.mendoza.123473@umindanao.edu.ph|0917-111-0018|Rachel Mendoza|password123
+123474|Samuel Castillo|College of Business Administration Education|BSBA|s.castillo.123474@umindanao.edu.ph|0917-111-0019|Samuel Castillo|password123
+123475|Trisha Navarro|College of Arts and Sciences Education|BS Psychology|t.navarro.123475@umindanao.edu.ph|0917-111-0020|Trisha Navarro|password123
+123476|Ulysses Ramos|College of Computing Education|BSCS|u.ramos.123476@umindanao.edu.ph|0917-111-0021|Ulysses Ramos|password123
+123477|Vanessa Aquino|College of Accounting Education|BSA|v.aquino.123477@umindanao.edu.ph|0917-111-0022|Vanessa Aquino|password123
+123478|William Reyes|College of Engineering Education|BSCpE|w.reyes.123478@umindanao.edu.ph|0917-111-0023|William Reyes|password123
+123479|Xandra Villanueva|College of Teacher Education|BSED|x.villanueva.123479@umindanao.edu.ph|0917-111-0024|Xandra Villanueva|password123
+123480|Yohan Cruz|College of Computing Education|BSIT|y.cruz.123480@umindanao.edu.ph|0917-111-0025|Yohan Cruz|password123
+123481|Zara Bautista|College of Business Administration Education|BSBA|z.bautista.123481@umindanao.edu.ph|0917-111-0026|Zara Bautista|password123
+123482|Adrian Perez|College of Engineering Education|BSME|a.perez.123482@umindanao.edu.ph|0917-111-0027|Adrian Perez|password123
+123483|Beatrice Lim|College of Accounting Education|BSA|b.lim.123483@umindanao.edu.ph|0917-111-0028|Beatrice Lim|password123
+123484|Christian Salazar|College of Computing Education|BSCS|c.salazar.123484@umindanao.edu.ph|0917-111-0029|Christian Salazar|password123
+123485|Diana Padilla|College of Arts and Sciences Education|AB Communication|d.padilla.123485@umindanao.edu.ph|0917-111-0030|Diana Padilla|password123
+123486|Elijah Santiago|College of Engineering Education|BSCE|e.santiago.123486@umindanao.edu.ph|0917-111-0031|Elijah Santiago|password123
+123487|Faith Morales|College of Computing Education|BSIT|f.morales.123487@umindanao.edu.ph|0917-111-0032|Faith Morales|password123
+123488|Gabriel Dominguez|College of Business Administration Education|BSBA|g.dominguez.123488@umindanao.edu.ph|0917-111-0033|Gabriel Dominguez|password123
+123489|Hazel Ortega|College of Teacher Education|BEED|h.ortega.123489@umindanao.edu.ph|0917-111-0034|Hazel Ortega|password123
+123490|Ian Flores|College of Computing Education|BSCS|i.flores.123490@umindanao.edu.ph|0917-111-0035|Ian Flores|password123
+123491|Jasmine Valdez|College of Accounting Education|BSA|j.valdez.123491@umindanao.edu.ph|0917-111-0036|Jasmine Valdez|password123
+123492|Kyle Soriano|College of Engineering Education|BSEE|k.soriano.123492@umindanao.edu.ph|0917-111-0037|Kyle Soriano|password123
+123493|Leah Cabrera|College of Computing Education|BSIT|l.cabrera.123493@umindanao.edu.ph|0917-111-0038|Leah Cabrera|password123
+123494|Matthew Dela Cruz|College of Business Administration Education|BSBA|m.delacruz.123494@umindanao.edu.ph|0917-111-0039|Matthew Dela Cruz|password123
+123495|Nadine Pineda|College of Arts and Sciences Education|BS Psychology|n.pineda.123495@umindanao.edu.ph|0917-111-0040|Nadine Pineda|password123
+123496|Oliver Manalo|College of Computing Education|BSCS|o.manalo.123496@umindanao.edu.ph|0917-111-0041|Oliver Manalo|password123
+123497|Paula Herrera|College of Teacher Education|BSED|p.herrera.123497@umindanao.edu.ph|0917-111-0042|Paula Herrera|password123
+123498|Rafael Aquino|College of Engineering Education|BSCE|r.aquino.123498@umindanao.edu.ph|0917-111-0043|Rafael Aquino|password123
+123499|Samantha Garcia|College of Computing Education|BSIT|s.garcia.123499@umindanao.edu.ph|0917-111-0044|Samantha Garcia|password123
+123500|Theodore Ramos|College of Accounting Education|BSA|t.ramos.123500@umindanao.edu.ph|0917-111-0045|Theodore Ramos|password123
+123501|Uma Reyes|College of Business Administration Education|BSBA|u.reyes.123501@umindanao.edu.ph|0917-111-0046|Uma Reyes|password123
+123502|Victor Mendoza|College of Engineering Education|BSME|v.mendoza.123502@umindanao.edu.ph|0917-111-0047|Victor Mendoza|password123
+123503|Wendy Castillo|College of Computing Education|BSCS|w.castillo.123503@umindanao.edu.ph|0917-111-0048|Wendy Castillo|password123
+123504|Xavier Torres|College of Arts and Sciences Education|AB Communication|x.torres.123504@umindanao.edu.ph|0917-111-0049|Xavier Torres|password123
+123505|Yvonne Flores|College of Teacher Education|BEED|y.flores.123505@umindanao.edu.ph|0917-111-0050|Yvonne Flores|password123
+123506|Zachary Rivera|College of Computing Education|BSIT|z.rivera.123506@umindanao.edu.ph|0917-111-0051|Zachary Rivera|password123
+123507|Alyssa Fernandez|College of Accounting Education|BSA|a.fernandez.123507@umindanao.edu.ph|0917-111-0052|Alyssa Fernandez|password123
+123508|Brandon Martinez|College of Engineering Education|BSCpE|b.martinez.123508@umindanao.edu.ph|0917-111-0053|Brandon Martinez|password123
+123509|Clarisse Gonzales|College of Computing Education|BSCS|c.gonzales.123509@umindanao.edu.ph|0917-111-0054|Clarisse Gonzales|password123
+123510|Dominic Perez|College of Business Administration Education|BSBA|d.perez.123510@umindanao.edu.ph|0917-111-0055|Dominic Perez|password123
+123511|Erika Navarro|College of Arts and Sciences Education|BS Psychology|e.navarro.123511@umindanao.edu.ph|0917-111-0056|Erika Navarro|password123
+123512|Francis Bautista|College of Computing Education|BSIT|f.bautista.123512@umindanao.edu.ph|0917-111-0057|Francis Bautista|password123
+123513|Grace Santiago|College of Teacher Education|BSED|g.santiago.123513@umindanao.edu.ph|0917-111-0058|Grace Santiago|password123
+123514|Henry Lim|College of Engineering Education|BSCE|h.lim.123514@umindanao.edu.ph|0917-111-0059|Henry Lim|password123

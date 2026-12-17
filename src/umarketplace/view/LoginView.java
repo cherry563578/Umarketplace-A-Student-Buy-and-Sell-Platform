@@ -9,7 +9,7 @@ import java.net.URL;
 import javax.swing.*;
 
 public class LoginView extends JFrame {
-
+	private static final long serialVersionUID = 1L;
     public JTextField studentIdOrEmailField;
     public JPasswordField passwordField;
     public JButton loginButton;
@@ -27,9 +27,9 @@ public class LoginView extends JFrame {
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
 
-        Font regularFont = loadCustomFont("HelveticaNowDisplay-Regular.ttf", Font.PLAIN, 15f);
+        Font regularFont = loadCustomFont("fonts/HelveticaNowDisplay-Regular.ttf", Font.PLAIN, 15f);
 
-        BackgroundPanel bgPanel = new BackgroundPanel("UMarketplace.jpg");
+        BackgroundPanel bgPanel = new BackgroundPanel("backgrounds/UMarketplace.jpg");
         bgPanel.setLayout(null);
         setContentPane(bgPanel);
 
@@ -164,10 +164,12 @@ public class LoginView extends JFrame {
     }
 
     class BackgroundPanel extends JPanel {
+    		private static final long serialVersionUID = 1L;
         private Image backgroundImage;
 
         public BackgroundPanel(String imagePath) {
-            backgroundImage = new ImageIcon(imagePath).getImage();
+        		URL url = getClass().getResource("/" + imagePath);
+            backgroundImage = (url != null) ? new ImageIcon(url).getImage() : null;
         }
 
         @Override

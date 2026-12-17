@@ -6,11 +6,11 @@ import java.awt.event.MouseEvent;
 import java.net.URL;
 import javax.swing.*;
 import javax.swing.plaf.basic.BasicButtonUI;
-import umarketplace.model.Listing;
+import umarketplace.model.Items;
 
-public class ListingCardPanel extends JPanel {
+public class HomePageItemsPanel extends JPanel {
     private static final long serialVersionUID = 1L;
-    private static final String CARD_BACKGROUND_PATH = "ListingCardPanel.png";
+    private static final String CARD_BACKGROUND_PATH = "backgrounds/ListingCardPanel.png";
 
     private final Image cardBackgroundImage;
 
@@ -21,15 +21,15 @@ public class ListingCardPanel extends JPanel {
     public final JLabel priceLabel = new JLabel();
     public final JButton contactButton = new JButton();
 
-    public ListingCardPanel(int width, int height) {
+    public HomePageItemsPanel(int width, int height) {
         setLayout(null);
         setSize(width, height);
         setOpaque(false);
 
         this.cardBackgroundImage = loadImage(CARD_BACKGROUND_PATH);
 
-        Font regularFont = loadCustomFont("HelveticaNowDisplay-Regular.ttf", Font.PLAIN, 13);
-        Font boldFont = loadCustomFont("HelveticaNowDisplay-Bold.ttf", Font.PLAIN, 18);
+        Font regularFont = loadCustomFont("fonts/HelveticaNowDisplay-Regular.ttf", Font.PLAIN, 13);
+        Font boldFont = loadCustomFont("fonts/HelveticaNowDisplay-Bold.ttf", Font.PLAIN, 18);
 
         int padX = 14;
         int innerW = width - (padX * 2);
@@ -105,9 +105,12 @@ public class ListingCardPanel extends JPanel {
         return null;
     }
 
-    public void bindListing(Listing item, ImageIcon scaledIcon) {
+    public void bindListing(Items item, ImageIcon scaledIcon) {
         categoryLabel.setText(item.getCategory());
-        titleLabel.setText(item.getTitle());
+
+        String fullTitle = item.getTitle() == null ? "" : item.getTitle().trim();
+        titleLabel.setText(truncateWithEllipsis(fullTitle, 15));
+        titleLabel.setToolTipText(fullTitle.isEmpty() ? null : fullTitle);
 
         Font f = statusLabel.getFont();
         String fontFamily = (f != null) ? f.getFamily().replace("'", "") : "SansSerif";
@@ -122,6 +125,19 @@ public class ListingCardPanel extends JPanel {
 
         priceLabel.setText(String.format("PHP %,.0f", item.getPrice()));
         imageLabel.setIcon(scaledIcon);
+    }
+
+    private String truncateWithEllipsis(String text, int maxChars) {
+        if (text == null || maxChars <= 0) {
+            return "";
+        }
+        if (text.length() <= maxChars) {
+            return text;
+        }
+        if (maxChars <= 3) {
+            return "...".substring(0, maxChars);
+        }
+        return text.substring(0, maxChars - 3).trim() + "...";
     }
 
     private String escapeCardHtml(String s) {
@@ -176,5 +192,32 @@ public class ListingCardPanel extends JPanel {
             // if font file is missing or unreadable
         }
         return new Font("SansSerif", style, Math.round(size));
+    }
+    
+    public void onCardClick(Runnable action) {
+        Cursor hand = new Cursor(Cursor.HAND_CURSOR);
+        setCursor(hand);
+        imageLabel.setCursor(hand);
+        categoryLabel.setCursor(hand);
+        statusLabel.setCursor(hand);
+
+        MouseAdapter handler = new MouseAdapter() {
+            @Override
+            public void mouseClicked(MouseEvent e) {
+                if (SwingUtilities.isLeftMouseButton(e) && isVisible() && action != null) {
+                    Component clicked = SwingUtilities.getDeepestComponentAt(
+                        HomePageItemsPanel.this, e.getX(), e.getY()
+                    );
+                    if (clicked != contactButton && !SwingUtilities.isDescendingFrom(clicked, contactButton)) {
+                        action.run();
+                    }
+                }
+            }
+        };
+
+        addMouseListener(handler);
+        imageLabel.addMouseListener(handler);
+        categoryLabel.addMouseListener(handler);
+        statusLabel.addMouseListener(handler);
     }
 }

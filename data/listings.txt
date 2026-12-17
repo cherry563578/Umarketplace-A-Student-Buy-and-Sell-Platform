@@ -1,0 +1,62 @@
+L001|Uniforms|PE uniform set|RESERVED|350.0|pe.jpg|Marco Santos|m.santos.123456@umindanao.edu.ph|0917-111-0001|Like New|Complete PE shirt and jogging pants, medium size.
+L002|School Supplies|Sketchpad|AVAILABLE|100.0|sketchpad.jpg|Bianca Reyes|b.reyes.123457@umindanao.edu.ph|0917-111-0002|Brand New|Spiral drawing pad with thick acid-free sheets.
+L003|Electronics|ASUS laptop|RESERVED|6500.0|asus.jpg|Carlo Mendoza|c.mendoza.123458@umindanao.edu.ph|0917-111-0003|Good|Runs smoothly for coursework, charger included.
+L004|Electronics|Ethernet cable|AVAILABLE|250.0|utp.jpg|Denise Cruz|d.cruz.123459@umindanao.edu.ph|0917-111-0004|Like New|Cat6 LAN cable, tested working for lab/dorm setup.
+L005|Electronics|Sci cal|SOLD|450.0|scical.jpg|Ethan Villanueva|e.villanueva.123460@umindanao.edu.ph|0917-111-0005|Good|Scientific calculator with slide cover, all keys intact.
+L006|Books|1984|AVAILABLE|220.0|1984.jpg|Fiona Bautista|f.bautista.123461@umindanao.edu.ph|0917-111-0006|Good|1984 by George Orwell
+L007|School Supplies|Gel Pen Pack|AVAILABLE|85.0|gel.jpg|Gabriel Navarro|g.navarro.123462@umindanao.edu.ph|0917-111-0007|Brand New|Black 0.5mm pens, pack of 6.
+L008|Others|UM tumbler|AVAILABLE|300.0|tumbler.jpg|Hannah Aquino|h.aquino.123463@umindanao.edu.ph|0917-111-0008|Like New|Official UM tumbler merch
+L009|Electronics|Wireless Mouse|AVAILABLE|380.0||Ivan Ramos|i.ramos.123464@umindanao.edu.ph|0917-111-0009|Like New|2.4GHz USB receiver included, works for laptop/PC.
+L010|School Supplies|HBV BallPen|AVAILABLE|60.0|hbv-pen.JPG|Julia Fernandez|j.fernandez.123465@umindanao.edu.ph|0917-111-0010|Brand New|Set of 12 ballpoint pens for note-taking and communication projects.
+L011|Electronics|SanDisk Flash Drive (64GB)|AVAILABLE|300.0|sandisk-usb.jpg|Kevin Garcia|k.garcia.123466@umindanao.edu.ph|0917-111-0011|Brand New|64GB USB Type-C flash drive for storing programming files and school projects.
+L012|School Supplies|Accounting Book Volume 2|AVAILABLE|120.0|financial-accounting.jpg|Lara Martinez|l.martinez.123467@umindanao.edu.ph|0917-111-0012|Good|Accounting reference book covering financial accounting topics and exercises.
+L013|School Supplies|Metric Scale|AVAILABLE|20.0|metric-scale.jpg|Miguel Torres|m.torres.123468@umindanao.edu.ph|0917-111-0013|Like New|Metric measuring scale useful for engineering drawings and measurements.
+L014|School Supplies|Casio Sci Cal|RESERVED|250.0|casio-scientific.jpg|Nicole Flores|n.flores.123469@umindanao.edu.ph|0917-111-0014|Like New|Scientific calculator suitable for accounting computations and mathematics.
+L015|Electronics|Melgeek Real81 Keyboard|AVAILABLE|750.0|melgeek-keyboard.jpg|Oscar Rivera|o.rivera.123470@umindanao.edu.ph|0917-111-0015|Like New|Mechanical keyboard for programming, typing, and computer laboratory activities.
+L016|School Supplies|Cattleya Index Card|AVAILABLE|15.0|cattleya-index.jpg|Patricia Gonzales|p.gonzales.123471@umindanao.edu.ph|0917-111-0016|Brand New|Index cards for lesson preparation, classroom activities, and student notes.
+L017|School Supplies|Graphing Paper|AVAILABLE|25.0|graphing-paper.jpg|Quentin Herrera|q.herrera.123472@umindanao.edu.ph|0917-111-0017|Brand New|Graphing paper for engineering calculations, plotting, and technical exercises.
+L018|Electronics|A4tech Mouse|AVAILABLE|100.0|a4tech-mouse.jpg|Rachel Mendoza|r.mendoza.123473@umindanao.edu.ph|0917-111-0018|Like New|USB computer mouse suitable for programming and everyday computer use.
+L019|School Supplies|Casio AX-120ST|AVAILABLE|150.0|casio-ax120st.jpg|Samuel Castillo|s.castillo.123474@umindanao.edu.ph|0917-111-0019|Good|Desktop calculator useful for business computations and accounting activities.
+L020|School Supplies|Highlighter Set|AVAILABLE|40.0|highlighter-set.jpg|Trisha Navarro|t.navarro.123475@umindanao.edu.ph|0917-111-0020|Brand New|Six-color highlighter set for organizing psychology notes and reading materials.
+L021|Electronics|Realme Earphones|AVAILABLE|70.0|realme-earphones.jpg|Ulysses Ramos|u.ramos.123476@umindanao.edu.ph|0917-111-0021|Brand New|Wired earphones suitable for online lectures, coding tutorials, and audio activities.
+L022|School Supplies|NoBrand Sci Cal|RESERVED|100.0|scientific-calculator.jpg|Vanessa Aquino|v.aquino.123477@umindanao.edu.ph|0917-111-0022|Like New|Functional scientific calculator for mathematical and accounting computations.
+L023|School Supplies|Ruler|AVAILABLE|10.0|ruler.jpg|William Reyes|w.reyes.123478@umindanao.edu.ph|0917-111-0023|Good|Straight ruler for technical drawing, measurements, and engineering activities.
+L024|School Supplies|Weekly Plan Sticky Notes|AVAILABLE|25.0|weekly-sticky-notes.jpg|Xandra Villanueva|x.villanueva.123479@umindanao.edu.ph|0917-111-0024|Brand New|Weekly planning sticky notes for organizing lesson schedules and school tasks.
+L025|Electronics|HDMI Cable|AVAILABLE|70.0|hdmi-cable.JPG|Yohan Cruz|y.cruz.123480@umindanao.edu.ph|0917-111-0025|Like New|One-meter HDMI cable for connecting computers to monitors and external displays.
+L026|Others|UM Tote Bag|AVAILABLE|80.0|um-tote-bag.jpg|Zara Bautista|z.bautista.123481@umindanao.edu.ph|0917-111-0026|Good|University tote bag for carrying notebooks, documents, and everyday school essentials.
+L027|School Supplies|Staedtler Pencil|AVAILABLE|10.0|staedtler-pencil.jpg|Adrian Perez|a.perez.123482@umindanao.edu.ph|0917-111-0027|Brand New|Staedtler pencil suitable for engineering sketches, diagrams, and written calculations.
+L028|School Supplies|Daiso Cutting Mat|SOLD|50.0|daiso.jpg|Beatrice Lim|b.lim.123483@umindanao.edu.ph|0917-111-0028|Like New|Perfect for cutting A4 sized paper
+L029|Electronics|Realme Type-C Charger|AVAILABLE|120.0|realme-charger.jpg|Christian Salazar|c.salazar.123484@umindanao.edu.ph|0917-111-0029|Like New|Type-C charging adapter for compatible devices and everyday campus use.
+L030|School Supplies|No BackPrint Photo Paper|AVAILABLE|75.0|glossy-photo-paper.jpg|Diana Padilla|d.padilla.123485@umindanao.edu.ph|0917-111-0030|Brand New|Waterproof glossy photo paper for communication projects, layouts, and printed presentations.
+L031|School Supplies|Hard Copy Paper(A4)|AVAILABLE|65.0|bond-paper-a4.jpg|Elijah Santiago|e.santiago.123486@umindanao.edu.ph|0917-111-0031|Brand New|A4 bond paper for engineering reports, technical documents, and school submissions.
+L032|Electronics|Apple EarPods (Type-C)|AVAILABLE|400.0|apple-earpods.jpg|Faith Morales|f.morales.123487@umindanao.edu.ph|0917-111-0032|Like New|Type-C wired earphones for listening to programming tutorials and online lectures.
+L033|School Supplies|Stapler|AVAILABLE|25.0|stapler.jpg|Gabriel Dominguez|g.dominguez.123488@umindanao.edu.ph|0917-111-0033|Good|Compact stapler for organizing business reports, documents, and printed assignments.
+L034|School Supplies|Intermediate Paper|AVAILABLE|25.0|intermediate-paper.jpg|Hazel Ortega|h.ortega.123489@umindanao.edu.ph|0917-111-0034|Brand New|Intermediate paper for classroom activities, teaching demonstrations, and written exercises.
+L035|Electronics|Orashare Powerbank|RESERVED|220.0|orashare-powerbank.jpg|Ian Flores|i.flores.123490@umindanao.edu.ph|0917-111-0035|Like New|Portable power bank for charging devices during classes and computer laboratory sessions.
+L036|School Supplies|Foldable Clipboard|AVAILABLE|35.0|pinkclipboard.jpg|Jasmine Valdez|j.valdez.123491@umindanao.edu.ph|0917-111-0036|Good|Foldable clipboard for organizing accounting worksheets and computation papers.
+L037|Electronics|IOS Charger(Lightning)|AVAILABLE|65.0|ios-charger.jpg|Kyle Soriano|k.soriano.123492@umindanao.edu.ph|0917-111-0037|Good|Lightning charger for IOS
+L038|School Supplies|ENMY Acrylic Marker|AVAILABLE|200.0|enmy-marker.jpg|Leah Cabrera|l.cabrera.123493@umindanao.edu.ph|0917-111-0038|Like New|36 pieces acrylic markers ideal for arts and crafts.
+L039|School Supplies|B&E Correction Tape|AVAILABLE|10.0|correction-tape.jpg|Matthew Dela Cruz|m.delacruz.123494@umindanao.edu.ph|0917-111-0039|Brand New|Correction tape for keeping business worksheets, notes, and written reports neat.
+L040|Books|Jose Rizal Book|AVAILABLE|75.0|rizal-life-works.jpg|Nadine Pineda|n.pineda.123495@umindanao.edu.ph|0917-111-0040|Good|Reference book about the life, writings, and contributions of Jose Rizal.
+L041|School Supplies|Berkeley Sketch Pad|AVAILABLE|130.0|berkeley-sketchpad.jpg|Oliver Manalo|o.manalo.123496@umindanao.edu.ph|0917-111-0041|Like New|Sketchpad for arts.
+L042|School Supplies|Color Index Self Adhesive|AVAILABLE|20.0|color-index.jpg|Paula Herrera|p.herrera.123497@umindanao.edu.ph|0917-111-0042|Brand New|Self-adhesive colored index tabs for organizing lesson plans and teaching materials.
+L043|School Supplies|Scotch Tape|AVAILABLE|15.0|scotch-tape.jpg|Rafael Aquino|r.aquino.123498@umindanao.edu.ph|0917-111-0043|Good|Scotch Tape for stationary and crafts.
+L044|School Supplies|Curly Scissors|AVAILABLE|20.0|curly-scissors.jpg|Samantha Garcia|s.garcia.123499@umindanao.edu.ph|0917-111-0044|Like New|Curly scissors for arts and crafts.
+L045|School Supplies|Crayons|AVAILABLE|25.0|crayons.jpg|Theodore Ramos|t.ramos.123500@umindanao.edu.ph|0917-111-0045|Good|8 pieces crayons for coloring.
+L046|School Supplies|Hard Copy Paper(Legal)|AVAILABLE|75.0|bond-paper-legal.jpg|Uma Reyes|u.reyes.123501@umindanao.edu.ph|0917-111-0046|Brand New|Legal-size bond paper for business documents, reports, and printed forms.
+L047|School Supplies|Oil Pastels|AVAILABLE|40.0|oil-pastel.jpg|Victor Mendoza|v.mendoza.123502@umindanao.edu.ph|0917-111-0047|Good|Oil Pastel for coloring.
+L048|School Supplies|Canon SciCal|AVAILABLE|300.0|canon-scical.jpg|Wendy Castillo|w.castillo.123503@umindanao.edu.ph|0917-111-0048|Like New|Scientific Calculator for calculations.
+L049|School Supplies|Pilot Permanent Marker|AVAILABLE|25.0|pilot-marker.jpg|Xavier Torres|x.torres.123504@umindanao.edu.ph|0917-111-0049|Brand New|Permanent marker for labeling communication materials and preparing presentation boards.
+L050|School Supplies|Yellow Paper|AVAILABLE|50.0|yellow-paper.jpg|Yvonne Flores|y.flores.123505@umindanao.edu.ph|0917-111-0050|Brand New|Yellow paper for classroom exercises, teaching demonstrations, and learning activities.
+L051|School Supplies|Canson Watercolour Pad|AVAILABLE|140.0|canson.jpg|Zachary Rivera|z.rivera.123506@umindanao.edu.ph|0917-111-0051|Good|Watercolour pad for arts and crafts.
+L052|School Supplies|Stabilo Highlighters|AVAILABLE|50.0|stabilo.jpg|Alyssa Fernandez|a.fernandez.123507@umindanao.edu.ph|0917-111-0052|Like New|Highlighters for highlighting texts.
+L053|School Supplies|Whiteboard Marker|AVAILABLE|20.0|faber.jpg|Brandon Martinez|b.martinez.123508@umindanao.edu.ph|0917-111-0053|Brand New|Faber Castell Whiteboard marker for writing on the board.
+L054|School Supplies|Staedtler Eraser|AVAILABLE|40.0|staedtler-eraser.jpg|Clarisse Gonzales|c.gonzales.123509@umindanao.edu.ph|0917-111-0054|Like New|Eraser for erasing.
+L055|Uniforms|PE Uniform Set|AVAILABLE|300.0|pe-set.jpg|Dominic Perez|d.perez.123510@umindanao.edu.ph|0917-111-0055|Good|PE Uniform Set, with top and pants.
+L056|Uniforms|ID Sling|AVAILABLE|80.0|id-sling.jpg|Erika Navarro|e.navarro.123511@umindanao.edu.ph|0917-111-0056|Good|ID Sling.
+L057|Others|CCE Pin|AVAILABLE|15.0|pin.jpg|Francis Bautista|f.bautista.123512@umindanao.edu.ph|0917-111-0057|Like New|CCE Pin from Liber Enterprise.
+L058|School Supplies|Kanex Stapler|AVAILABLE|25.0|kanex.jpg|Grace Santiago|g.santiago.123513@umindanao.edu.ph|0917-111-0058|Brand New|HD-45NR Stapler from Kanex.
+L059|Others|Laptop Case|AVAILABLE|30.0|laptopcase.jpg|Henry Lim|h.lim.123514@umindanao.edu.ph|0917-111-0059|Good|Laptop Case for laptop protection.
+L060|School Supplies|Mini Paper Clips|SOLD|35.0|data/images/1797384702839_paperclips.jpg|Marco Santos|m.santos.123456@umindanao.edu.ph|0917-111-0001|Like New|Mini Paper Clips for stationary and crafts.
+L061|School Supplies|Scissor|AVAILABLE|15.0|data/images/1797384845391_scissor.jpg|Marco Santos|m.santos.123456@umindanao.edu.ph|0917-111-0001|Good|Black scissors for stationary and crafts.
+L062|School Supplies|Monggol 2 Pencil|SOLD|120.0|data/images/1797385060335_mongol.jpg|Marco Santos|m.santos.123456@umindanao.edu.ph|0917-111-0001|Brand New|Pencils for writing.
