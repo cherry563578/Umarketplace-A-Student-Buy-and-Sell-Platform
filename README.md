@@ -6,9 +6,13 @@
 ‣ Login or register an account
 
 **Home Page**
+
 ‣ Item categories - Organizes listing (e.g., Books, Uniforms, School Supplies, Electronics, Others
+
 ‣ Price categories - Organizes listing based on price (e.g., All, under PHP 299, PHP 300 - 499 etc.)
+
 ‣ Browse + Search and Filter - Allows students to view all active listings and filter items by category and price.
+
 ‣ View item listing details where the item condition and description including the seller information can be found.
 > No in-app payment, cart or checkout. Transactions happen offline. 
 
@@ -16,8 +20,11 @@
 ‣ View all actions made and their timestamps
 
 **User Page**
+
 ‣ View and Edit user profile information
+
 ‣ Add, Edit and Delete item lisitings
+
 ‣ Automatic sorting of item listings by status (reserved then available and sold)
 
 # DSA (model > ItemsFileStore)
@@ -34,11 +41,11 @@
    ‣ O(N log N)
 
 # Team Members and Roles
-‣ Cherry Love Del A. Booc - Front end and back end programmer
+   Cherry Love Del A. Booc - Front end and back end programmer
 
-‣ Yuki Hannah C. Mercado - Documentation
+   Yuki Hannah C. Mercado - Documentation
 
-‣ Ark Daniel G. Alegarbes - Documentation
+   Ark Daniel G. Alegarbes - Documentation
 
 # How To Run:
 1. Download or clone the **UMarketplace** repository from GitHub (`<> Code` → `Download ZIP`, then extract).
